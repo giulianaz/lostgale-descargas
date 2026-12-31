@@ -2,11 +2,11 @@
 
 ![Portada de LOSTGALE](portada.jpg)
 
-Una aventura de Kiro y Lili para Windows. Esta versión incluye el **prólogo** y el **capítulo 1** completos.
+Una aventura de Kiro y Lili para Windows. Esta versión incluye el **prólogo**, el **capítulo 1** y el **capítulo 2** completos.
 
 ## [⬇ Descargar la última versión](https://github.com/giulianaz/lostgale-descargas/releases/latest/download/LOSTGALE-Windows.zip)
 
-Pesa unos 193 MB. No hay que instalar nada ni estar en línea para jugar.
+Pesa unos 322 MB. No hay que instalar nada ni estar en línea para jugar.
 
 ## Cómo jugar
 
@@ -18,16 +18,17 @@ Pesa unos 193 MB. No hay que instalar nada ni estar en línea para jugar.
 
 ## Controles
 
-| | Teclado | Mando (tipo Xbox) |
-|---|---|---|
-| Moverse | WASD o flechas | Palanca o cruceta |
-| Saltar y avanzar texto | Espacio | A |
-| Interactuar | E | X |
-| Resortera | Mantener Q, apuntar y soltar | Mantener RT, apuntar y soltar |
-| Bolso, mapa y opciones | Esc | Menú |
-| Pantalla completa | F11 | En Opciones |
+| | Teclado | Xbox | Nintendo | PlayStation |
+|---|---|---|---|---|
+| Moverse | WASD o flechas | Palanca o cruceta | Palanca o cruceta | Palanca o cruceta |
+| Saltar, avanzar texto y defender | Espacio | A | A | ✕ |
+| Contraatacar | F | B | B | ○ |
+| Interactuar | E | X | Y | □ |
+| Resortera: mantener, apuntar y soltar | Q | RT | ZR | R2 |
+| Bolso, mapa y opciones | Esc | Menú | + | Opciones |
+| Pantalla completa | F11 | En Opciones | En Opciones | En Opciones |
 
-El resto está en `LEEME.txt`, dentro del ZIP. Se pueden cambiar en Opciones.
+El juego reconoce el mando y muestra sus letras. El resto está en `LEEME.txt`, dentro del ZIP. Se pueden cambiar en Opciones.
 
 ## Qué necesita
 
@@ -36,6 +37,6 @@ El resto está en `LEEME.txt`, dentro del ZIP. Se pueden cambiar en Opciones.
 
 ## Actualizar a una versión nueva
 
-Descarga el ZIP nuevo y reemplaza la carpeta anterior. Las partidas se guardan aparte, así que no se pierden.
+Descarga el ZIP nuevo y reemplaza la carpeta anterior. Las partidas se guardan aparte, así que no se pierden: la primera vez que lo abres, el juego nuevo las trae solo.
 
 Todas las versiones están en [Releases](https://github.com/giulianaz/lostgale-descargas/releases).
