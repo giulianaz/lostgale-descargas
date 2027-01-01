@@ -6,7 +6,7 @@ Una aventura de Kiro y Lili para Windows. Esta versión incluye el **prólogo**,
 
 ## [⬇ Descargar la última versión](https://github.com/giulianaz/lostgale-descargas/releases/latest/download/LOSTGALE-Windows.zip)
 
-Pesa unos 322 MB. No hay que instalar nada ni estar en línea para jugar.
+Pesa unos 328 MB. No hay que instalar nada ni estar en línea para jugar.
 
 ## Cómo jugar
 
